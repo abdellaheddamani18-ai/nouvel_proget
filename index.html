@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio professionnel de Abdellah Eddamani - Développeur Web en Formation" />
+  <title>Abdellah Eddamani — Développeur Web</title>
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts - Typographies premium -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- React via CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+
+  <!-- ========== LOADER (optionnel) ========== -->
+  <div id="page-loader" class="page-loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- ========== BOUTON RETOUR EN HAUT ========== -->
+  <button id="scroll-to-top" class="scroll-to-top" title="Retour en haut">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header id="header" class="header">
+    <nav class="navbar">
+      <div class="navbar-container">
+        <!-- Logo/Branding -->
+        <div class="navbar-brand">
+          <a href="#home" class="brand-link">
+            <span class="brand-icon">AE</span>
+            <span class="brand-text">Abdellah</span>
+          </a>
+        </div>
+
+        <!-- Navigation Menu -->
+        <div class="nav-menu">
+          <a href="#home" class="nav-link active" data-section="home">
+            <span>Accueil</span>
+          </a>
+          <a href="#about" class="nav-link" data-section="about">
+            <span>À propos</span>
+          </a>
+          <a href="#skills" class="nav-link" data-section="skills">
+            <span>Compétences</span>
+          </a>
+          <a href="#formation" class="nav-link" data-section="formation">
+            <span>Formation</span>
+          </a>
+          <a href="#projects" class="nav-link" data-section="projects">
+            <span>Projets</span>
+          </a>
+          <a href="#contact" class="nav-link" data-section="contact">
+            <span>Contact</span>
+          </a>
+        </div>
+
+        <!-- Theme Toggle + Mobile Menu -->
+        <div class="navbar-actions">
+          <button id="theme-toggle" class="theme-toggle" title="Toggle dark mode">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Développeur Web en Formation</span>
+        </div>
+        
+        <h1 class="hero-title">
+          Abdellah <span class="accent-gradient">Eddamani</span>
+        </h1>
+        
+        <p class="hero-subtitle">
+          Étudiant en Licence 2 Informatique à la Faculté des Sciences Semlalia. 
+          Passionné par le développement web moderne, l'UI/UX et les technologies front-end.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>Voir mes projets</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Me contacter</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Projets réalisés</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">6</span>
+            <span class="stat-label">Technos maîtrisées</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">2024</span>
+            <span class="stat-label">Année de début</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-container">
+          <div class="avatar-circle"></div>
+          <div class="avatar-glow"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll pour explorer</span>
+      <div class="scroll-arrow">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section about-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">À propos de moi</h2>
+        <p class="section-subtitle">Découvrez mon parcours et mes aspirations</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text-block">
+          <div class="about-intro">
+            <p class="text-lg">
+              Bonjour ! Je suis Abdellah, étudiant passionné en deuxième année de licence 
+              Sciences Informatiques à la Faculté des Sciences Semlalia de Marrakech.
+            </p>
+          </div>
+
+          <div class="about-paragraphs">
+            <p>
+              Mon parcours académique a commencé par un bac Sciences Physiques, suivi d'une 
+              première année en cycle préparatoire MIP (Maths-Informatique-Physique). Ces 
+              foundations solides m'ont permis de me réorienter vers l'informatique pure, 
+              où j'ai découvert ma passion pour le <strong>développement web</strong>.
+            </p>
+
+            <p>
+              Au cours de ma formation, j'ai eu l'opportunité de travailler sur plusieurs 
+              projets pratiques combinant HTML, CSS, JavaScript, jQuery et React. J'aime 
+              particulièrement les défis de <strong>design responsif</strong>, d'<strong>optimisation UX</strong> 
+              et de <strong>création d'interfaces modernes</strong>.
+            </p>
+
+            <p>
+             <em> kk </em>
+            </p>
+          </div>
+
+          <div class="about-qualities">
+            <div class="quality-item">
+              <i class="fas fa-lightbulb"></i>
+              <span>Créativité & Innovation</span>
+            </div>
+            <div class="quality-item">
+              <i class="fas fa-cogs"></i>
+              <span>Rigueur Technique</span>
+            </div>
+            <div class="quality-item">
+              <i class="fas fa-handshake"></i>
+              <span>Travail en Équipe</span>
+            </div>
+            <div class="quality-item">
+              <i class="fas fa-rocket"></i>
+              <span>Apprentissage Rapide</span>
+            </div>
+          </div>
+
+          <div class="about-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span><strong>Marrakech</strong>, Maroc</span>
+          </div>
+        </div>
+
+        <div class="about-sidebar">
+          <div class="about-card">
+            <h3>Infos rapides</h3>
+            <div class="about-info-list">
+              <div class="info-item">
+                <span class="info-label">Formation</span>
+                <span class="info-value">Licence 2 Informatique</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Établissement</span>
+                <span class="info-value">Faculté Sciences Semlalia</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Année d'étude</span>
+                <span class="info-value">2025-2026</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Intérêts</span>
+                <span class="info-value">Web Dev, UI/UX, Front-end</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-links">
+            <a href="https://github.com/aeddamani4452-oss" target="_blank" rel="noopener noreferrer" class="social-link github">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/abdellah-eddamani-540b25371" target="_blank" rel="noopener noreferrer" class="social-link linkedin">
+              <i class="fab fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:a.eddamani4452@uca.ac.ma" class="social-link email">
+              <i class="fas fa-envelope"></i>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="section skills-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Compétences Techniques</h2>
+        <p class="section-subtitle">Maîtrise et pratique des technologies web modernes</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="skill-group">
+          <div class="skill-category">
+            <h3>Frontend</h3>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-header">
+              <span class="skill-icon">
+                <i class="fab fa-html5"></i>
+              </span>
+              <span class="skill-name">HTML5</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" data-level="85"></div>
+              </div>
+              <span class="progress-percent">85%</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-header">
+              <span class="skill-icon">
+                <i class="fab fa-css3-alt"></i>
+              </span>
+              <span class="skill-name">CSS3</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" data-level="78"></div>
+              </div>
+              <span class="progress-percent">78%</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-header">
+              <span class="skill-icon">
+                <i class="fab fa-js"></i>
+              </span>
+              <span class="skill-name">JavaScript</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" data-level="72"></div>
+              </div>
+              <span class="progress-percent">72%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-group">
+          <div class="skill-category">
+            <h3>Libraries & Frameworks</h3>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-header">
+              <span class="skill-icon">
+                <i class="fab fa-jquery"></i>
+              </span>
+              <span class="skill-name">jQuery</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" data-level="65"></div>
+              </div>
+              <span class="progress-percent">65%</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-header">
+              <span class="skill-icon">
+                <i class="fab fa-react"></i>
+              </span>
+              <span class="skill-name">React</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" data-level="55"></div>
+              </div>
+              <span class="progress-percent">55%</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-header">
+              <span class="skill-icon">
+                <i class="fas fa-database"></i>
+              </span>
+              <span class="skill-name">Responsive Design</span>
+            </div>
+            <div class="skill-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" data-level="80"></div>
+              </div>
+              <span class="progress-percent">80%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMATION SECTION ========== -->
+  <section id="formation" class="section formation-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Formation Académique</h2>
+        <p class="section-subtitle">Mon parcours éducatif et expériences universitaires</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Licence 2 Sciences Informatiques</h3>
+              <span class="timeline-date">2025 – 2026</span>
+            </div>
+            <p class="timeline-institution">Faculté des Sciences Semlalia, Marrakech</p>
+            <div class="timeline-body">
+              <p>
+                Continuation de ma formation universitaire en informatique. Modules fondamentaux : 
+                Programmation Web 2, Algorithmique avancée, Bases de données, Systèmes d'exploitation, 
+                Réseaux informatiques et Programmation orientée objet.
+              </p>
+              <div class="timeline-highlights">
+                <span class="highlight-tag">Programmation Web</span>
+                <span class="highlight-tag">Algorithmes</span>
+                <span class="highlight-tag">Bases de données</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Cycle Préparatoire MIP</h3>
+              <span class="timeline-date">2024 – 2025</span>
+            </div>
+            <p class="timeline-institution">Faculté des Sciences Semlalia, Marrakech</p>
+            <div class="timeline-body">
+              <p>
+                Première année d'études supérieures dans le cycle préparatoire intégré. 
+                Formation solide en mathématiques, informatique théorique, programmation en C, 
+                et physique générale. Base essentielle pour la spécialisation en informatique.
+              </p>
+              <div class="timeline-highlights">
+                <span class="highlight-tag">Programmation C</span>
+                <span class="highlight-tag">Mathématiques</span>
+                <span class="highlight-tag">Physique</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item last">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Baccalauréat Sciences Physiques</h3>
+              <span class="timeline-date">2024</span>
+            </div>
+            <p class="timeline-institution">Lycée Public, Marrakech</p>
+            <div class="timeline-body">
+              <p>
+                Formation secondaire complète avec option française. Spécialités en sciences 
+                physiques et mathématiques. Obtention du baccalauréat avec base solide en 
+                sciences et initiation aux fondamentaux du raisonnement logique.
+              </p>
+              <div class="timeline-highlights">
+                <span class="highlight-tag">Physique-Chimie</span>
+                <span class="highlight-tag">Mathématiques</span>
+                <span class="highlight-tag">SVT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION (React) ========== -->
+  <section id="projects" class="section projects-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Mes Projets</h2>
+        <p class="section-subtitle">Réalisations et travaux pratiques</p>
+      </div>
+
+      <!-- React projects container -->
+      <div id="react-projects-root"></div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Parlons Ensemble</h2>
+        <p class="section-subtitle">Des questions ? Une opportunité ? Je suis tout ouïe</p>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-form-wrapper">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="form-name">Nom complet *</label>
+              <input type="text" id="form-name" name="name" placeholder="Votre nom" required />
+              <span class="form-error" id="error-name"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="form-email">Adresse email *</label>
+              <input type="email" id="form-email" name="email" placeholder="votre@email.com" required />
+              <span class="form-error" id="error-email"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject">Sujet *</label>
+              <input type="text" id="form-subject" name="subject" placeholder="Quel est votre sujet ?" required />
+              <span class="form-error" id="error-subject"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Message *</label>
+              <textarea id="form-message" name="message" rows="6" placeholder="Votre message détaillé..." required></textarea>
+              <span class="form-error" id="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <span>Envoyer mon message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+
+            <div class="form-success" id="form-success" style="display: none;">
+              <i class="fas fa-check-circle"></i>
+              <span>Merci ! Votre message a bien été reçu. Je vous répondrai au plus tôt.</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <h3>Coordonnées</h3>
+            <div class="contact-info-items">
+              <div class="contact-info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <span class="label">Email</span>
+                  <a href="mailto:a.eddamani4452@uca.ac.ma">a.eddamani4452@uca.ac.ma</a>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <span class="label">Localisation</span>
+                  <span>Marrakech, Maroc</span>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                  <span class="label">Établissement</span>
+                  <span>Faculté Sciences Semlalia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <h3>Connectez-vous</h3>
+            <div class="social-links">
+              <a href="https://github.com/aeddamani4452-oss" target="_blank" rel="noopener noreferrer" class="social-icon github" title="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/abdellah-eddamani-540b25371" target="_blank" rel="noopener noreferrer" class="social-icon linkedin" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="mailto:a.eddamani4452@uca.ac.ma" class="social-icon email" title="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-container">
+    <p class="footer-text">
+      © 2024-2025 Abdellah Eddamani
+      <span class="footer-divider">•</span>
+      Projet Programmation Web 2
+      <span class="footer-divider">•</span>
+      <a href="https://www.uca.ac.ma/" target="_blank" rel="noopener noreferrer">
+        Université Cadi Ayyad
+      </a>
+    </p>
+  </div>
+</footer>
+  <!-- Scripts -->
+  <script type="text/babel" src="script.js"></script>
+
+</body>
+</html>
